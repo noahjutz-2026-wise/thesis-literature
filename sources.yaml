@@ -855,6 +855,23 @@ meyerHarnessingDiscreteRepresentations2024:
     - Meyer, Edan
     - White, Adam
     - Machado, Marlos C.
+MinigridMiniworld23:
+  type: article
+  title: 'Minigrid & miniworld: Modular & customizable reinforcement learning environments for goal-oriented tasks'
+  parent:
+    type: proceedings
+    title: Advances in neural information processing systems 36, new orleans, LA, USA
+  date: 2023-12
+  author:
+    - Chevalier-Boisvert, Maxime
+    - Dai, Bolun
+    - Towers, Mark
+    - Perez-Vicente, Rodrigo
+    - Willems, Lucas
+    - Lahlou, Salem
+    - Pal, Suman
+    - Castro, Pablo Samuel
+    - Terry, Jordan
 mjlab:
   type: misc
   title: 'mjlab: a lightweight framework for GPU-accelerated robot learning'
