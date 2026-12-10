@@ -503,6 +503,8 @@ GoogledeepmindMujoco_warp2026:
     date: 2026-11-11
   publisher: Google DeepMind
   date: 2026-11-11
+  collaborator:
+    - Google DeepMind
 hafnerMasteringDiverseDomains2024:
   type: report
   title: Mastering Diverse Domains through World Models
