@@ -21,16 +21,14 @@ abdenebaouiConnectionistArchitectureLearning2007:
     - Beetz, Michael
     - Englert, Roman
 abdenebaouiDiplomThesisImplementationEvaluation2007:
-  type: article
+  type: thesis
   title: Implementation and Evaluation of a Connectionist Learning Architecture in a Simulated ”Brio Labyrinth Game”
-  page-range: 427-430
-  url: https://web.archive.org/web/20211018180031/https://robotik.dfki-bremen.de/uploads/tx_dfkiprojects/Dipl_Arbeit_Larbi_Abenebaoui.pdf
-  parent:
-    type: periodical
-    title: Lecture Notes in Computer Science
+  url:
+    value: https://web.archive.org/web/20211018180031/https://robotik.dfki-bremen.de/uploads/tx_dfkiprojects/Dipl_Arbeit_Larbi_Abenebaoui.pdf
+    date: 2026-12-14
+  publisher:
+    name: Springer Berlin Heidelberg
   date: 2007
-  serial-number:
-    doi: 10.1007/978-3-540-74565-5_32
   author:
     - Abdenebaoui, Larbi
 aggarwalNeuralNetworksDeep2023:
