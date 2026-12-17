@@ -412,6 +412,22 @@ elasriRTHCPDealingInference2025:
     - Rambour, Clément
     - Sigaud, Olivier
     - Thome, Nicolas
+featherstoneRigidBodyDynamics2008:
+  type: book
+  title: Rigid {Body} {Dynamics} {Algorithms}
+  language: en
+  url:
+    value: http://link.springer.com/10.1007/978-1-4899-7560-7
+    date: 2026-12-16
+  publisher:
+    name: Springer US
+    location: Boston, MA
+  date: 2008
+  serial-number:
+    doi: 10.1007/978-1-4899-7560-7
+    isbn: 978-0-387-74314-1
+  author:
+    - Featherstone, Roy
 fischertechnik_kugellabyrinth:
   type: article
   title: Kugel-{Labyrinth} mit {Linear}-{Antrieben} und {Joystick}-{Steuerung}
@@ -814,6 +830,23 @@ liuReferenceArchitectureReinforcement2026:
   author:
     - Liu, Xiaoran
     - David, Istvan
+lynchModernRoboticsMechanics2017:
+  type: book
+  title: 'Modern {Robotics}: Mechanics, {Planning}, and {Control}'
+  language: en
+  edition: 1
+  url:
+    value: https://www.cambridge.org/core/product/identifier/9781316661239/type/book
+    date: 2026-12-16
+  publisher:
+    name: Cambridge University Press
+  date: 2017-05-25
+  serial-number:
+    doi: 10.1017/9781316661239
+    isbn: 978-1-316-66123-9 978-1-107-15630-2 978-1-316-60984-2
+  author:
+    - Lynch, Kevin M.
+    - Park, Frank C.
 marble_maze:
   type: repository
   title: Marble Maze (Unity + ML-Agents)
