@@ -548,6 +548,22 @@ hafnerMasteringDiverseDomains2024:
     - Pasukonis, Jurgis
     - Ba, Jimmy
     - Lillicrap, Timothy
+ibrahimComprehensiveOverviewReward2024:
+  type: report
+  title: Comprehensive Overview of Reward Engineering and Shaping in Advancing Reinforcement Learning Applications
+  url:
+    value: http://arxiv.org/abs/2408.10215
+    date: 2026-12-21
+  parent:
+    title: arXiv.org
+  date: 2024-07-22
+  serial-number:
+    doi: 10.48550/arXiv.2408.10215
+  author:
+    - Ibrahim, Sinan
+    - Mostafa, Mostafa
+    - Jnadi, Ali
+    - Osinenko, Pavel
 jaegerInvitationDeepReinforcement2024:
   type: article
   title: An Invitation to Deep Reinforcement Learning
