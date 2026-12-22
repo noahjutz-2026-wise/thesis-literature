@@ -1384,6 +1384,15 @@ rllib:
     - Gonzalez, Joseph
     - Jordan, Michael
     - Stoica, Ion
+rllib-docs:
+  type: misc
+  title: Ray RLlib documentation
+  url:
+    value: https://docs.ray.io/en/latest/rllib/rllib-env.html
+    date: 2026-12-22
+  date: 2026
+  author:
+    - Anyscale, Inc.
 ros2:
   type: article
   title: 'Robot Operating System 2: Design, Architecture, and Uses In The Wild'
