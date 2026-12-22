@@ -524,7 +524,7 @@ godoyDeepLearningPyTorch:
     - Godoy, Daniel Voigt
 GoogledeepmindMujoco_warp2026:
   type: repository
-  title: google-deepmind/mujoco_warp
+  title: MuJoCo Warp
   url:
     value: https://github.com/google-deepmind/mujoco_warp
     date: 2026-11-11
