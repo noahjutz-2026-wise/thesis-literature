@@ -164,6 +164,9 @@ bergattMinimierungUndUntersuchung:
   type: thesis
   title: Minimierung und {Untersuchung} des {Simulation}-{Reality}-{Gaps} anhand eines {BRIO}-{Labyrinth}-{Spiels}
   language: de
+  url:
+    value: https://robotik.dfki-bremen.de/fileadmin/content/ric/research/robots/brio/MA_Arbeit_Constantin_Bergatt.pdf
+    date: 2026-12-23
   date: 2009-03
   author:
     - Bergatt, Constantin
@@ -228,7 +231,9 @@ bouteillerReinforcementLearningRandom2020:
 build123d:
   type: repository
   title: 'build123d: A Python-based parametric CAD library'
-  url: https://github.com/gumyr/build123d
+  url:
+    value: https://github.com/gumyr/build123d
+    date: 2026-12-23
   date: 2025-02
   serial-number:
     doi: 10.5281/zenodo.14872323
@@ -937,8 +942,9 @@ MinigridMiniworld23:
 mjlab:
   type: misc
   title: 'mjlab: a lightweight framework for GPU-accelerated robot learning'
-  url: https://arxiv.org/abs/2601.22074
   date: 2026
+  serial-number:
+    doi: arXiv:2601.22074
   author:
     - Zakka, Kevin
     - Liao, Qiayuan
