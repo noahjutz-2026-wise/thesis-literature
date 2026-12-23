@@ -161,14 +161,12 @@ Bergatt2009Quantification:
     - Kirchner, Elsa Andrea
     - Kirchner, Frank
 bergattMinimierungUndUntersuchung:
-  type: report
+  type: web
   title: Minimierung und {Untersuchung} des {Simulation}-{Reality}-{Gaps} anhand eines {BRIO}-{Labyrinth}-{Spiels}
   language: de
   url:
     value: https://robotik.dfki-bremen.de/fileadmin/content/ric/research/robots/brio/MA_Arbeit_Constantin_Bergatt.pdf
     date: 2026-12-23
-  parent:
-    title: Zotero
   date: 2009-03
   author:
     - Bergatt, Constantin
